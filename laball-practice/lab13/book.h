@@ -3,8 +3,9 @@
 #include <string>
 #include <cstdlib> // std::exit
  클래스1.h: 지난 실습에서 만든 클래스에 다음을 추가
--print함수를 가상으로
-// -가상소멸자 virtual ~book default
+//print함수를 가상으로
+//getprice도 가상으로 만들기
+// -가상소멸자 virtual ~book default 
 // virtual ~book() =default
 // virtual ~book()= default
 // virtual ~book()= default

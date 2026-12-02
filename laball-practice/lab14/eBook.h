@@ -3,7 +3,9 @@
 #include <string>
 #include <cstdlib> // std::exit
 #include "book.h"
-
+//include "bookException.h"
+4. 클래스3.h: 지난 실습에서 만든 클래스에 다음을 변경
+std::exit함수를 호출하는 부분을 예외클래스에 메시지를 넣어 던지게 변경
 namespace LeeDahae2449069
 {
     // book 클래스를 공개적으로(public) 상속하는 eBook 클래스
@@ -19,6 +21,9 @@ namespace LeeDahae2449069
             {
                 std::cout << "invalid eBook rate\n";
                 std::exit(1);
+            // 예외 클래스에 메시지를 넣어 던지게 변경
+            //    throw bookException {"invalid book ID"};]
+            // 그리고 북 익셉션 쓰니까 위에 인클루드
             }
         }
     public:

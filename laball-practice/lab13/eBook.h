@@ -5,6 +5,7 @@
 #include "book.h"
 클래스3.h: 지난 실습에서 만든 클래스를 이용
 -print함수를 가상으로
+//getprice를 오버라이딩하기. 오버라이으 안써줘도 됨. 
 
 namespace LeeDahae2449069
 {
@@ -38,7 +39,7 @@ namespace LeeDahae2449069
 
         // print 재정의: title, id, price는 protected라서 직접 접근 가능
         //               eBook 가격은 출력할 때 계산 (price는 정가 그대로 둠)
-    void print(std::ostream& os = std::cout) const
+    void print(std::ostream& os = std::cout) const //override
         {
             os << title << "(";
             os.fill('0');

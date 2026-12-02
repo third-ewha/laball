@@ -1,3 +1,7 @@
+// #include"eBook.h"
+// #include <memory>
+// #include <vector>
+
 4. main.cpp: 테스트
 -slicing problem
 클래스3 객체를 원하는 값으로 초기화하여 선언한 후 print함수 호출
